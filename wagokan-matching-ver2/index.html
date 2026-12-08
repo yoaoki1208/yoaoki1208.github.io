@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="和合館工学舎 案件マッチング MVP ver2 画面確認用デモ">
+  <title>和合館｜案件マッチング MVP ver2</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="demo-bar"><strong>MVP ver2</strong><span>画面確認用デモです。認証・メール送信は行いません。実際の個人情報は入力しないでください。</span><button type="button" id="reset-demo">デモをリセット</button></div>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#projects"><span class="brand-name">和合館<span class="brand-wave"></span></span><span class="brand-description">会員案件マッチング<small>MVP ver2 · UI prototype</small></span></a>
+      <p class="nav-label">会員メニュー</p>
+      <nav id="member-nav" aria-label="会員メニュー"></nav>
+      <p class="nav-label">画面を確認する</p>
+      <nav aria-label="デモ画面"><a href="#login" class="nav-link">ログイン・アカウント設定</a><a href="#admin" class="nav-link">事務局管理</a></nav>
+      <div class="sidebar-note">初回に必要な機能だけを。<br>案件掲載・検索・応募・状況管理。</div>
+      <div class="profile"><span class="avatar">佐</span><span><strong id="profile-company">青木建設</strong><small id="profile-person">担当者：佐藤（デモ）</small></span></div>
+      <a class="logout" href="#login">ログアウト画面へ</a>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><span class="eyebrow">WAGOKAN MEMBERS</span><span class="version-tag">機能限定版</span></div><label class="role-label">表示する立場<select id="demo-role" aria-label="表示する立場"><option value="aoki">青木建設｜佐藤</option><option value="aoba">青葉土木｜高橋</option><option value="admin">和合館事務局｜田中</option></select></label></header>
+      <div id="screen" class="content" tabindex="-1"></div>
+      <footer class="footer">和合館工学舎 会員案件マッチング <span>MVP ver2 · サンプルデータ / 未実装のUIデモ</span><a href="https://yoaoki1208.github.io/wagokan-matching/" target="_blank" rel="noopener">採用版UIを別タブで見る ↗</a></footer>
+    </main>
+  </div>
+  <dialog id="confirm-dialog"><form method="dialog"><span class="eyebrow">確認</span><h2 id="confirm-title"></h2><p id="confirm-copy"></p><div class="actions"><button value="cancel" class="btn">戻る</button><button value="ok" id="confirm-ok" class="btn primary">実行する</button></div></form></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>画面を確認するにはJavaScriptを有効にしてください。実際の会員認証・データ送信は行いません。</noscript>
+</body>
+</html>
