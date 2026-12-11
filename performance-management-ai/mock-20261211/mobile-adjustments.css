@@ -1,0 +1,12 @@
+/* v0.5: reference layout retained; mobile entry actions moved. */
+:root{--teal:#bd2632}
+#proposal-open{grid-template-columns:26px 1fr auto}#proposal-open .txt{white-space:nowrap}
+.primary{background:#bd2632}
+@media(max-width:700px){
+.mobile-header{background:#11343d;align-items:center}
+.mobile-header strong{font-size:16px;line-height:1.4}
+.mobile-entry-actions{display:none!important}
+#feature-app .topline [data-manual-start],#feature-app #go-import,#feature-app .topline [data-pe-choice],.top [data-manual-start]{display:none!important}
+#project-workbench-bar [data-pw-new],#project-workbench-bar [data-manual-start],#project-workbench-bar [data-pe-choice]{display:none!important}
+.mobile-navigation button.active{color:#bd2632;background:#fbeef0}
+}
