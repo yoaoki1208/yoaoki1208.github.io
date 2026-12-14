@@ -28,7 +28,7 @@
   }
   function seedTasks(projects) {
     const names = ['入札説明書・添付資料の照合', '同種工事実績と評定点の確認', '施工計画書の社内承認', '参加申請書類の提出'];
-    return projects.filter(project => project.origin === 'demo' && Number.isInteger(project.id) && project.id >= 1 && project.id <= 20).flatMap((project, i) => TYPES.map((type, j) => ({
+    return projects.filter(project => project.origin === 'demo' && Number.isInteger(project.id) && project.id >= 1 && project.id <= 25).flatMap((project, i) => TYPES.map((type, j) => ({
       id: 'p' + project.id + '-t' + j,
       project: project.id,
       title: names[j],

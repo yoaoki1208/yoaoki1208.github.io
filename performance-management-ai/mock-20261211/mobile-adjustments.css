@@ -10,3 +10,8 @@
 #project-workbench-bar [data-pw-new],#project-workbench-bar [data-manual-start],#project-workbench-bar [data-pe-choice]{display:none!important}
 .mobile-navigation button.active{color:#bd2632;background:#fbeef0}
 }
+
+/* Shared case shell: identical across list, calendar and tasks. */
+#project-workbench-bar .pw-new-project{background:#bd2632;border-color:#bd2632}
+#project-workbench-bar .pw-main-tabs button[aria-selected=true]{color:#bd2632}
+#project-workbench-bar button:focus-visible{outline-color:#bd2632}

@@ -1,0 +1,4 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const M=require('../project-workbench.js');
+test('half-year crosses calendar year with real month boundaries',()=>{assert.deepEqual(M.timelineRange('2026-12-14','halfYear'),{start:'2026-12-01',end:'2027-05-31',count:182});});
+test('one-year leap span includes February 29 and returns twelve month bands',()=>{const r=M.timelineRange('2027-12-14','year');assert.deepEqual(r,{start:'2027-12-01',end:'2028-11-30',count:366});assert.equal(M.monthBands(r.start,r.end).length,12);});
+test('long view retains scheduled project bands and dates',()=>{const p={id:21,name:'sample',bidStart:'2027-05-10',bidEnd:'2027-05-28',date:'2027-06-04'};const r=M.timelineRange('2026-12-14','halfYear');assert.equal(M.periodLayout([p],r.start,r.end).length,1);assert.equal(M.daySummary(M.calendarEvents([p],[]),'2027-05-28').count,1);});
