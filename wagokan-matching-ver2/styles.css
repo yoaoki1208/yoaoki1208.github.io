@@ -4,3 +4,5 @@
 body[data-area="admin"] .role-label{display:none}
 
 .brand-logo{display:block;width:56px;height:auto;flex-shrink:0}.auth-brand img{display:block;width:76px;height:auto;margin:0 auto 20px}.auth-brand{text-align:center}body[data-area="admin"] .brand-logo{width:56px}@media(max-width:760px){.brand-logo,body[data-area="admin"] .brand-logo{width:38px}.brand{align-items:center}.auth-brand img{width:64px}}
+
+.signed-out #member-nav,.signed-out .role-label,.signed-out .profile,.signed-out .logout,.signed-out .sidebar-note,.signed-out .sidebar>.nav-label{display:none}
