@@ -97,3 +97,8 @@ workflow-navigation.js/css、engineer-locks.js、project-workbench.js、features
 - 利用者・システム内での処理完結、外部汎用AIへの送信・学習利用禁止を要件に追加。
 - AI改善のローカル基盤を作成し、単体テスト5件成功。ステージングへの接続と検証は未完了。
 - 公開モックのUI・動作は変更なし。内部コード・機密データは公開物に含めない。戻す先は直前の公開版。
+
+
+## 2026-12-16 / ブランチと変更追跡
+- `codex/internal-ai-loop-20261216` に変更概要・検証・未完了を記録。内部コードはローカルGitに保持。
+- [追跡記録](history/2026-12-16-internal-ai-loop.md)を追加。公開UIは変更なし。
