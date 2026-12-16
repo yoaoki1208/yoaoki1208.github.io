@@ -6,3 +6,8 @@ body[data-area="admin"] .role-label{display:none}
 .brand-logo{display:block;width:56px;height:auto;flex-shrink:0}.auth-brand img{display:block;width:76px;height:auto;margin:0 auto 20px}.auth-brand{text-align:center}body[data-area="admin"] .brand-logo{width:56px}@media(max-width:760px){.brand-logo,body[data-area="admin"] .brand-logo{width:38px}.brand{align-items:center}.auth-brand img{width:64px}}
 
 .signed-out #member-nav,.signed-out .role-label,.signed-out .profile,.signed-out .logout,.signed-out .sidebar-note,.signed-out .sidebar>.nav-label{display:none}
+
+/* Member and office screens use the same product shell. */
+.app{min-height:100vh}.session-identity{font-size:12px;color:var(--muted)}.signed-out .sidebar,.signed-out .topbar{display:none}.signed-out .app{display:block}.signed-out .content{min-height:calc(100vh - 90px);display:flex;align-items:center;justify-content:center;padding:40px 20px}.signed-out .auth-container{width:100%;max-width:460px;margin:0}.auth-container .eyebrow{display:block;text-align:center}.auth-container h1{text-align:center;margin-top:16px}.auth-note{text-align:center;line-height:1.9}.auth-help{font-size:12px;color:var(--muted);line-height:1.8;margin-top:24px}.auth-container .link{display:block;text-align:center}.logout{display:block}.auth-container input[type=password]{font-family:inherit}.footer{justify-content:center;gap:16px}@media(max-width:760px){.session-identity{font-size:11px}.signed-out .content{padding:24px 16px}.signed-out .auth-container .panel{padding:28px 22px}.sidebar .logout{margin-top:10px;text-align:right;font-size:12px}.topbar{flex-wrap:wrap}.auth-container h1{font-size:24px}}
+
+.aside-panel .info-row{grid-template-columns:1fr;gap:6px}.aside-panel dd{overflow-wrap:anywhere}
